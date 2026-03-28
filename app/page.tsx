@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main className="px-7 py-10 bg-black h-screen text-white text-xl relative">
-      <div className="outli flex gap-5 bg-emerald-800 px-5 py-2 items-center rounded-xl">
+      <div className="outli flex gap-5 bg-emerald-700 px-5 py-2 items-center rounded-xl">
         <h1 className="fa fa-search"/>
         <input type="text" placeholder="Search Contact Number"/>
       </div>

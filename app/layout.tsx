@@ -14,8 +14,14 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Layout",
-  description: "Layout Page, perent page",
+  title: "Masum Software Lab",
+  description: "Phone Analog, Masum Bank | Bkash",
+  
+  manifest: '/manifest.json',
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'default'
+  }
 };
 
 export default function RootLayout({
